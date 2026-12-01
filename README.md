@@ -18,18 +18,18 @@ AI concentration from UQAC (Québec, Canada), dual-degree programme. Research in
 
 #### Selected projects
 
-- **[DocuFlow AI](https://github.com/Glenrunc/DocuflowAI)** — Offline processing of administrative
-  documents: OCR (docTR), field extraction and question answering with a local LLM (Ollama).
-  FastAPI, PostgreSQL, React.
-- **[Chatbot UQAC](https://github.com/Glenrunc/Chatbot_UQAC)** — Retrieval-augmented question answering
-  over a 400-page institutional manual, with bge-m3 embeddings, cross-encoder reranking and qwen3:8b.
-  Runs on a laptop.
 - **[sysrev-search](https://github.com/Glenrunc/sysrev-search)** — Automates the search phase of
   systematic reviews: search strings for PubMed, Embase, Scopus, Web of Science and Cochrane,
   direct search of open sources, deduplication, citation chasing and PRISMA-S reporting.
   Web interface and MCP server. Early development.
 - **[MI7](https://github.com/Glenrunc/MI7_seg_impaint_deepfake)** — Detection, recognition, removal
   and deepfake re-synthesis of people in video streams. PyTorch.
+- **[DocuFlow AI](https://github.com/Glenrunc/DocuflowAI)** — Offline processing of administrative
+  documents: OCR (docTR), field extraction and question answering with a local LLM (Ollama).
+  FastAPI, PostgreSQL, React.
+- **[Chatbot UQAC](https://github.com/Glenrunc/Chatbot_UQAC)** — Retrieval-augmented question answering
+  over a 400-page institutional manual, with bge-m3 embeddings, cross-encoder reranking and qwen3:8b.
+  Runs on a laptop.
 - **[CNN from scratch](https://github.com/Glenrunc/CNN_from_scratch)** — Convolutional neural network
   in C++ with no external libraries: tensors, convolution, backpropagation and optimiser.
 - **[Hack Compiler Suite](https://github.com/Glenrunc/Hack-Compiler-Suite)** — Assembler and VM
