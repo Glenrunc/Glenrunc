@@ -1,10 +1,18 @@
 ### Mattéo
 
-Computer science student specialising in artificial intelligence, currently at UQAC (Québec, Canada),
-after UTBM (France) and AGH (Kraków, Poland).
+AI research engineer working on multimodal AI (LLMs, VLMs, GNNs) and computer vision. Based in
+Paris, available from December 2026.
 
-I work mainly on deep learning, computer vision and document processing, with a preference for
-models and pipelines that run locally. I am looking for an AI / ML internship.
+Engineering degree in computer science from UTBM (France) and master's in computer science with an
+AI concentration from UQAC (Québec, Canada), dual-degree programme. Research internships at Luqia
+(formerly CRIM, Montréal) on multimodal climate misinformation detection, and at Another Brain
+(Paris) on bio-inspired motion detection for neuromorphic AI.
+
+#### Publications
+
+- **M. Pourcine**, H. Ghodrati, R. Farah. *An Explainable AI Framework for Fact-Checking
+  Environmental Claims from Text and Images.* Submitted to *Frontiers in Artificial Intelligence*,
+  under review.
 
 #### Selected projects
 
@@ -14,6 +22,12 @@ models and pipelines that run locally. I am looking for an AI / ML internship.
 - **[Chatbot UQAC](https://github.com/Glenrunc/Chatbot_UQAC)** — Retrieval-augmented question answering
   over a 400-page institutional manual, with bge-m3 embeddings, cross-encoder reranking and qwen3:8b.
   Runs on a laptop.
+- **[sysrev-search](https://github.com/Glenrunc/sysrev-search)** — Automates the search phase of
+  systematic reviews: search strings for PubMed, Embase, Scopus, Web of Science and Cochrane,
+  direct search of open sources, deduplication, citation chasing and PRISMA-S reporting.
+  Web interface and MCP server. Early development.
+- **[MI7](https://github.com/Glenrunc/MI7_seg_impaint_deepfake)** — Detection, recognition, removal
+  and deepfake re-synthesis of people in video streams. PyTorch.
 - **[CNN from scratch](https://github.com/Glenrunc/CNN_from_scratch)** — Convolutional neural network
   in C++ with no external libraries: tensors, convolution, backpropagation and optimiser.
 - **[Hack Compiler Suite](https://github.com/Glenrunc/Hack-Compiler-Suite)** — Assembler and VM
