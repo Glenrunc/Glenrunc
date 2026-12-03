@@ -18,10 +18,12 @@ AI concentration from UQAC (Québec, Canada), dual-degree programme. Research in
 
 #### Selected projects
 
-- **[sysrev-search](https://github.com/Glenrunc/sysrev-search)** — Automates the search phase of
-  systematic reviews: search strings for PubMed, Embase, Scopus, Web of Science and Cochrane,
-  direct search of open sources, deduplication, citation chasing and PRISMA-S reporting.
-  Web interface and MCP server. Early development.
+- **[litpilot](https://github.com/Glenrunc/litpilot)** — Runs literature reviews (systematic,
+  scoping, rapid) with Claude, from the search to data charting: search strings for PubMed,
+  Embase, Scopus, Web of Science and Cochrane, direct search of open sources, deduplication,
+  citation chasing, two-pass automated screening with Cohen's kappa, quote-checked full-text
+  decisions and data charting, PRISMA-S reporting. MCP server and web interface. Early
+  development.
 - **[MI7](https://github.com/Glenrunc/MI7_seg_impaint_deepfake)** — Detection, recognition, removal
   and deepfake re-synthesis of people in video streams. PyTorch.
 - **[DocuFlow AI](https://github.com/Glenrunc/DocuflowAI)** — Offline processing of administrative
