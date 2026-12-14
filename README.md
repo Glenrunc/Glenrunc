@@ -24,18 +24,7 @@ AI concentration from UQAC (Québec, Canada), dual-degree programme. Research in
   citation chasing, two-pass automated screening with Cohen's kappa, quote-checked full-text
   decisions and data charting, PRISMA-S reporting. MCP server and web interface. Early
   development.
-- **[MI7](https://github.com/Glenrunc/MI7_seg_impaint_deepfake)** — Detection, recognition, removal
-  and deepfake re-synthesis of people in video streams. PyTorch.
-- **[DocuFlow AI](https://github.com/Glenrunc/DocuflowAI)** — Offline processing of administrative
-  documents: OCR (docTR), field extraction and question answering with a local LLM (Ollama).
-  FastAPI, PostgreSQL, React.
-- **[Chatbot UQAC](https://github.com/Glenrunc/Chatbot_UQAC)** — Retrieval-augmented question answering
-  over a 400-page institutional manual, with bge-m3 embeddings, cross-encoder reranking and qwen3:8b.
-  Runs on a laptop.
-- **[CNN from scratch](https://github.com/Glenrunc/CNN_from_scratch)** — Convolutional neural network
-  in C++ with no external libraries: tensors, convolution, backpropagation and optimiser.
-- **[Hack Compiler Suite](https://github.com/Glenrunc/Hack-Compiler-Suite)** — Assembler and VM
-  translator for the Hack architecture, in C++.
+- **[DL self learning](https://github.com/Glenrunc/Micrograd_self__learning)** - Implement ViT, CLIP, Flamingo - No AI assistant, from scientific literature.
 
 #### Tools
 
